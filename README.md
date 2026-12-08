@@ -113,8 +113,8 @@ Me interesa construir soluciones <strong>reproducibles, documentadas y mantenibl
 ## Actividad
 
 <!-- METRICS_ES:START -->
-### 385 contribuciones en 2026
-**365 commits** · **21 días activos** · **mejor racha: 4 días**
+### 409 contribuciones en 2026
+**386 commits** · **22 días activos** · **mejor racha: 5 días**
 <!-- METRICS_ES:END -->
 
 <p align="center">
