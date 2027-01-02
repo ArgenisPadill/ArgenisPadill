@@ -113,8 +113,8 @@ I focus on building <strong>reproducible, documented, and maintainable solutions
 ## Activity
 
 <!-- METRICS_EN:START -->
-### 0 contributions in 2027
-**0 commits** · **0 active days** · **longest streak: 0 days**
+### 4 contributions in 2027
+**4 commits** · **1 active days** · **longest streak: 1 days**
 <!-- METRICS_EN:END -->
 
 <p align="center">
